@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **Superseded by [nicoceron/traza](https://github.com/nicoceron/traza).**
+> This repository is archived. Active development moved to **Traza** (Apache-2.0) — the evidence-first Colombian public-data intelligence platform covering 22,120+ sources (SECOP II, DANE, DIVIPOLA, RUES, OFAC) on DuckDB, Parquet, FastAPI, React, and MapLibre.
+
 # co/acc — Colombian Open Anti-Corruption Graph
 
 **Open-source data infrastructure that turns fragmented Colombian government datasets into a single auditable lake of corruption-relevant signals.** Solo-dev, AGPL, designed to run on a memory-constrained server.
